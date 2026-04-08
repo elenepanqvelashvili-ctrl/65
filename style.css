@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #1e202a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 900px;
+}
+
+.container h2 {
+    margin-bottom: 5px;
+}
+
+.container p {
+    color: #8b97c6;
+    margin-bottom: 20px;
+}
+
+
+.bttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.bttons button {
+    background-color: #252b43;
+    border: none;
+    border-radius: 8px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bttons button:hover {
+    background-color: #333a56;
+}
+
+.bttons h1 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.bttons p {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.meore {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.meore ul {
+    display: contents;
+}
+
+.meore button {
+    background-color: #252b43;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.meore button:hover {
+    background-color: #333a56;
+}
+
+.meore p {
+    font-size: 14px;
+    color: #8b97c6;
+}
+
+.meore h2,
+.meore h1 {
+    margin-top: 10px;
+    font-size: 22px;
+}
